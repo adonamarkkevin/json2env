@@ -1,0 +1,17 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": "5432",
+    "username": "admin",
+    "password": "secret123"
+  },
+  "api": {
+    "key": "your-api-key-here",
+    "url": "https://api.example.com"
+  },
+  "app": {
+    "name": "MyApp",
+    "environment": "development",
+    "debug": "true"
+  }
+}
